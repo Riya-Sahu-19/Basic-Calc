@@ -29,5 +29,5 @@ A menu-driven console calculator written in C++ supporting basic arithmetic oper
 - Menu loop and clean exit (6): Basic Calculation and EXIT...
 
 ## Author
-- Name: Yashvardhan Nagar
-- GitHub: https://github.com/Yashvardhan-nagar/Basic-Calculator-CPP
+- Name: Riya Sahu
+- GitHub: https://github.com/Riya-Sahu-19/Basic-Calc
